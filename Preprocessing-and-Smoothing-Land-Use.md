@@ -8,3 +8,5 @@ Because of the low resolution (10m per pixel), the original land-use data has ve
 4. Run `v.clean` on the resulting polygons (they're not valid otherwise)
 5. Run `v.generalize` with the *Snakes* algorithm to smooth the polygons - the default parameters seem fine
 6. Rasterize the polygons back (again into bytes) with the desired resolution
+
+The result can be used for [adding additional polygon data](https://github.com/boku-ilen/landscapelab/wiki/Adding-Polygons-Into-The-Land-Use-Data) and [tiled](https://github.com/boku-ilen/landscapelab/wiki/Tiling-a-Raster-Image) afterwards.
