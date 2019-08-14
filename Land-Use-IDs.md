@@ -1,0 +1,79 @@
+| Label                 | ID       |
+|-----------------------|----------|
+| Gebäude               | 11       |
+| Vesiegelte Flächen    | 12       |
+| offener Boden         | 31       |
+| Fels                  | 32       |
+| Gewässer              | 60       |
+| Schnee- und Eisdecke  | 70       |
+| Laubgehölze           | 91       |
+| Nadelgehölze          | 93       |
+| Strauchgesellschaften | 100      |
+| Acker unspezifisch    | 122      |
+| Grünland extensiv     | 125      |
+| Grünland Intensiv     | 126      |
+| Schilf                | 130      |
+| Grünland              | 151      |
+| Mais                  | 152      |
+| Weizen                | 153      |
+| Weide                 | 154      |
+| Gerste                | 155      |
+| Klee                  | 156      |
+| Soja                  | 157      |
+| Brache                | 158      |
+| Triticale             | 159      |
+| Rüben                 | 160      |
+| Wein                  | 161      |
+| Raps                  | 162      |
+| Roggen                | 163      |
+| Hafer                 | 164      |
+| Kartoffel             | 165      |
+| Kürbis                | 166      |
+| Sonnenblumen          | 167      |
+| Gemüse                | 168      |
+| Dinkel                | 169      |
+| Bohnen                | 170      |
+| Erbse                 | 171      |
+| Baumobst              | 172      |
+| Getreide              | 173      |
+| Hirse                 | 174      |
+| Randstreifen          | 175      |
+| Wicken                | 176      |
+| Aufforstung           | 177      |
+| Mohn                  | 178      |
+| Sorghum               | 179      |
+| Strauchbeeren         | 180      |
+| Emmer                 | 181      |
+| Kräuter               | 182      |
+| Buchweizen            | 183      |
+| Öllein                | 184      |
+| Hanf                  | 185      |
+| Schalenfrüchte        | 186      |
+| Kräuter               | 187      |
+| Linsen                | 188      |
+| Energieholz           | 189      |
+| Senf                  | 190      |
+| Mariendisteln         | 191      |
+| Energiegras           | 192      |
+| Erdbeeren             | 193      |
+| Phacelia              | 194      |
+| Rasen                 | 195      |
+| Leindotter            | 196      |
+| Hopfen                | 197      |
+| Lupinen               | 198      |
+| Amaranth              | 199      |
+| Ölrettich             | 200      |
+| Teich                 | 201      |
+| Gewächshaus           | 202      |
+| Folientunnel          | 203      |
+| Esparsette            | 204      |
+| Johanniskraut         | 205      |
+| Edelkastanien         | 206      |
+| Distel                | 207      |
+| Blumen                | 208      |
+| Kichererbse           | 209      |
+| Topinambur            | 210      |
+| Erdbeeren             | 211      |
+| Steinriegel           | 212      |
+| Obstbaum              | 213      |
+| Flachs                | 214      |
