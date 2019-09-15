@@ -17,5 +17,5 @@
 | Yes | 11 | 4 |
 | No | 12 | 4 |
 | Player Position Marker | 13 | 5 |
-| Top Left Corner | 14 | 6 |
-| Bottom Right Corner | 15 | 6 |
+| Extent Top Left Corner | 14 | 6 |
+| Extent Bottom Right Corner | 15 | 6 |
