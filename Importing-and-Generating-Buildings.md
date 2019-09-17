@@ -3,5 +3,6 @@
 3. Adapt `HEIGHT_FIELD_NAME` in the `import_building_footprints.py` command to the name of the shapefile field where the height is stored
 4. Adapt `SERVER_WD` in `create_buildings.py` to the path to the working directory which should be used (it should contain the textures, and the building 3D models will be dropped here into an `out` folder)
 5. Run the script: `python manage.py import_building_footprints --filename /path/to/buildings.shp --scenario_id 10`
-
-TODO: Conversion to DSCN files
+6. Open the minimal Godot project `landscapelab-server/buildings/project.godot` and wait for Godot to import all generated buildings (Unfortunately it seems like the only way to make Godot import files is by opening the editor there...)
+7. Run `godot -s exported_dae_to_importable_dscn.gd` in the `buildings` folder to convert the buildings in the `out` folder to importable DSCN files in the `importable` folder
+8. Move the importable buildings to where the client expects them to be (this is currently hardcoded until we have found a general solution for this)
