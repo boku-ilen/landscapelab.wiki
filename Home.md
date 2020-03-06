@@ -3,6 +3,7 @@ Welcome to the landscapelab wiki!
 # Client development
 - [Translation](https://github.com/boku-ilen/landscapelab/wiki/Translation)
 - [Drawing things onto the terrain (overlay system)](https://github.com/boku-ilen/landscapelab/wiki/Drawing-things-onto-the-terrain-(overlay-system))
+- [Adding Tools (PC-Perspective)](https://github.com/boku-ilen/landscapelab/wiki/Adding-Tools-(PC-Perspective))
 
 # Preprocessing
 - [Tiling a Raster Image](https://github.com/boku-ilen/landscapelab/wiki/Tiling-a-Raster-Image)
